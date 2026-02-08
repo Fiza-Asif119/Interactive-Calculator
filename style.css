@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1e1e2f 0%, #111119 100%);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.calculator-card {
+    width: 340px;
+    background: #1c1c1c;
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.display-container {
+    padding: 20px;
+    text-align: right;
+    margin-bottom: 20px;
+}
+
+#previous-op {
+    color: #888;
+    font-size: 0.9rem;
+    min-height: 20px;
+}
+
+#current-display {
+    color: #ffffff;
+    font-size: 3rem;
+    font-weight: 300;
+    overflow-x: auto;
+}
+
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    aspect-ratio: 1/1;
+    border: none;
+    border-radius: 50%;
+    background: #333;
+    color: white;
+    font-size: 1.4rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: transform 0.1s, background 0.3s;
+}
+
+.btn:active {
+    transform: scale(0.92);
+}
+
+.btn:hover {
+    background: #444;
+}
+
+.btn-operator {
+    background: #ff9f0a;
+}
+
+.btn-operator:hover {
+    background: #ffb340;
+}
+
+.btn-secondary {
+    background: #a5a5a5;
+    color: black;
+}
+
+.btn-secondary:hover {
+    background: #d4d4d2;
+}
+
+.btn-double {
+    grid-column: span 2;
+    aspect-ratio: auto;
+    border-radius: 50px;
+    text-align: left;
+    padding-left: 30px;
+}
